@@ -7,9 +7,7 @@ Welcome to the comprehensive documentation for the Sequence Board Game App! This
 - **[Home](Home)** - You are here
 - **[Game Rules & Strategy](Game-Rules-&-Strategy)** - Complete gameplay guide
 - **[Technical Documentation](Technical-Documentation)** - Architecture and implementation details
-- **[AI Implementation](AI-Implementation)** - How the AI opponents work
-- **[Installation Troubleshooting](Installation-Troubleshooting)** - Detailed problem-solving guide
-- **[Development Process](Development-Process)** - How this project was built
+
 
 ## 🎯 **Quick Links**
 
