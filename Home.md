@@ -9,14 +9,6 @@ Welcome to the comprehensive documentation for the Sequence Board Game App! This
 - **[Technical Documentation](Technical-Documentation)** - Architecture and implementation details
 
 
-## 🎯 **Quick Links**
-
-| Topic | Description |
-|-------|-------------|
-| **[Getting Started](Game-Rules-&-Strategy#getting-started)** | Quick start guide for new players |
-| **[AI Difficulty Levels](AI-Implementation#difficulty-levels)** | Understanding Suppandi, Chacha Chaudhary, and Chanakya |
-| **[Game Architecture](Technical-Documentation#architecture)** | How the code is organized |
-| **[Common Issues](Installation-Troubleshooting#common-issues)** | Solutions to frequent problems |
 
 ## 🎮 **About the Game**
 
